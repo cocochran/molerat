@@ -1,0 +1,12 @@
+[package]
+name = "molerat"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+iroh = "1.7.0"
+iroh-ping = "1.0.0"
+iroh-tickets = "1.0.0"
+irpc = "1.0.0"
+tracing-subscriber = "0.3.24"
