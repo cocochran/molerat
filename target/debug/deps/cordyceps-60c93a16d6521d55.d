@@ -1,0 +1,12 @@
+C:\Users\ccoch\Projects\molerat\target\debug\deps\cordyceps-60c93a16d6521d55.d: C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\lib.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\util.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\list.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\list\cursor.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\sorted_list.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\stack.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\mpsc_queue.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\loom.rs
+
+C:\Users\ccoch\Projects\molerat\target\debug\deps\libcordyceps-60c93a16d6521d55.rmeta: C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\lib.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\util.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\list.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\list\cursor.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\sorted_list.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\stack.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\mpsc_queue.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\loom.rs
+
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\lib.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\util.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\list.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\list\cursor.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\sorted_list.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\stack.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\mpsc_queue.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cordyceps-0.3.5\src\loom.rs:

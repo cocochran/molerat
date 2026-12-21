@@ -1,0 +1,11 @@
+C:\Users\ccoch\Projects\molerat\target\debug\deps\n0_error-e8e3d9f89bd6b535.d: C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\lib.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\any.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\error.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\ext.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\macros.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\meta.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\../examples/basic.rs
+
+C:\Users\ccoch\Projects\molerat\target\debug\deps\libn0_error-e8e3d9f89bd6b535.rmeta: C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\lib.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\any.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\error.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\ext.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\macros.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\meta.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\../examples/basic.rs
+
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\lib.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\any.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\error.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\ext.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\macros.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\meta.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\n0-error-1.0.3\src\../examples/basic.rs:

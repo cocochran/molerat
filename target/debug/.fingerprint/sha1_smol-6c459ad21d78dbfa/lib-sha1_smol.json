@@ -1,0 +1,1 @@
+{"rustc":222933465615791797,"features":"[]","declared_features":"[\"alloc\", \"serde\", \"std\"]","target":6619567058538150391,"profile":8979240926782815398,"path":205449692355506572,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"debug\\.fingerprint\\sha1_smol-6c459ad21d78dbfa\\dep-lib-sha1_smol","checksum":false}}],"rustflags":[],"config":9396254390672932401,"compile_kind":0}

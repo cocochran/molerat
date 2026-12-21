@@ -1,0 +1,12 @@
+C:\Users\ccoch\Projects\molerat\target\debug\deps\keccak-9c751b74da87bc51.d: C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\lib.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\backends.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\backends\soft.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\backends\x86.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\backends\x86\times4.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\consts.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\types.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\../README.md
+
+C:\Users\ccoch\Projects\molerat\target\debug\deps\libkeccak-9c751b74da87bc51.rmeta: C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\lib.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\backends.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\backends\soft.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\backends\x86.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\backends\x86\times4.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\consts.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\types.rs C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\../README.md
+
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\lib.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\backends.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\backends\soft.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\backends\x86.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\backends\x86\times4.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\consts.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\types.rs:
+C:\Users\ccoch\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keccak-0.2.4\src\../README.md:
