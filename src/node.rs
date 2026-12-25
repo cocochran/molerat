@@ -1,24 +1,60 @@
 use std::collections::HashMap;
 use std::{str, string};
 use std::time::{SystemTime, UNIX_EPOCH};
+use sysinfo::{Components, Disks, Cpu, Gpus};
 use iroh::{Endpoint, EndpointAddr, endpoint::presets};
 use irpc::{Client, WithChannels, channel::{mpsc, oneshot}, rpc_requests};
+use whoami::{devicename};
 
 pub fn record_current_time() -> u128 {
-    return SystemTime::now().duration_since(UNIX_EPOCH).expect("System time before UNIX epoch.").as_millis();
+    SystemTime::now().duration_since(UNIX_EPOCH).expect("System time before UNIX epoch.").as_millis()
 }
-
-
+#[derive(Default)]
 pub struct Node {
     pub name: String,
     pub peer_table: PeerTable,
     pub dram: u64,
     pub vram: u64,
     pub disk: u64,
+    pub is_coordinator: bool
 }
 
-pub fn get_device_name() -> String {
-    todo!();
+impl Node {
+    pub fn new(is_coordinator: bool) -> Option<Self> {
+        let mut node: Node = Self::default();
+        let name: Result<String, whoami::Error> = devicename();
+        if name.is_err() {
+            return None
+        }
+
+        node.name = name.unwrap();
+
+        if let Ok(sys) = sysinfo::System::new_all(){
+            node.dram = sys.total_memory();
+        }
+
+        if let Ok(gpus) = Gpus::new_with_refreshed_list(){
+            let mut total_memory: u64 = 0;
+            for gpu in &*gpus {
+                if gpu.total_memory().is_some() {
+                    total_memory += gpu.total_memory().unwrap();
+                }
+            } 
+            node.vram = total_memory;
+        }
+
+        if let Ok(disks) = Disks::new_with_refreshed_list() {
+            let mut total_disk: u64 = 0;
+            for disk in &*disks {
+                total_disk += disk.available_space();
+            }
+            node.disk = total_disk;
+        }
+        
+        node.is_coordinator = is_coordinator;
+        
+        Some(node)
+    }
 }
 
 #[derive(Debug, Copy, Clone)]
@@ -41,7 +77,7 @@ impl PeerTable {
     }
 
     pub fn record_connection(&mut self, id: iroh::EndpointId) -> PeerInfo {
-        return self.record_connection_at(id, record_current_time());
+        self.record_connection_at(id, record_current_time())
     }
 
         pub fn record_connection_at(&mut self, id: iroh::EndpointId, time: u128) -> PeerInfo {
@@ -51,7 +87,7 @@ impl PeerTable {
                 last_heartbeat_unix_ms: None,
             };
         self.peers.insert(id, peer_info);
-        return peer_info;
+        peer_info
     }
 
     pub fn record_heartbeat(&mut self, node_id: iroh::EndpointId) -> Option<u128> {
@@ -63,6 +99,18 @@ impl PeerTable {
         let peer_info: &mut PeerInfo = self.peers.get_mut(&node_id).unwrap();
         peer_info.last_heartbeat_unix_ms = Some(time);
 
-        return Some(time);
+        Some(time)
     }
+
+    pub fn remove_connection(&mut self, node_id: iroh::EndpointId) -> Option<PeerInfo> {
+        if self.peers.contains_key(&node_id) {
+            return None;
+        }
+        self.peers.remove(&node_id)
+    }
+
+    pub fn get(&mut self, node_id: iroh::EndpointId) -> Option<&PeerInfo> {
+        self.peers.get(&node_id)
+    }
+
 }

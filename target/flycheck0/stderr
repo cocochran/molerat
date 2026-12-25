@@ -17,9 +17,9 @@ warning: unused dependency `iroh-tickets`
    |
 help: consider removing the dependency on `iroh-tickets`
 warning: unused dependency `tracing-subscriber`
-  --> Cargo.toml:12:1
+  --> Cargo.toml:13:1
    |
-12 | tracing-subscriber = "0.3.24"
+13 | tracing-subscriber = "0.3.24"
    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
    |
 help: consider removing the dependency on `tracing-subscriber`
