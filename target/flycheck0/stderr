@@ -1,26 +1,2 @@
-    Checking molerat v0.1.0 (/home/cocochran/Projects/molerat)
+    Checking molerat v0.1.0 (C:\Users\ccoch\Projects\molerat)
 error: could not compile `molerat` (bin "molerat") due to 1 previous error
-warning: build failed, waiting for other jobs to finish...
-warning: unused dependency `iroh-ping`
- --> Cargo.toml:9:1
-  |
-9 | iroh-ping = "1.0.0"
-  | ^^^^^^^^^^^^^^^^^^^
-  |
-  = note: `cargo::unused_dependencies` is set to `warn` by default
-help: consider removing the dependency on `iroh-ping`
-warning: unused dependency `iroh-tickets`
-  --> Cargo.toml:10:1
-   |
-10 | iroh-tickets = "1.0.0"
-   | ^^^^^^^^^^^^^^^^^^^^^^
-   |
-help: consider removing the dependency on `iroh-tickets`
-warning: unused dependency `tracing-subscriber`
-  --> Cargo.toml:13:1
-   |
-13 | tracing-subscriber = "0.3.24"
-   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-   |
-help: consider removing the dependency on `tracing-subscriber`
-warning: `molerat` (manifest) generated 3 warnings
